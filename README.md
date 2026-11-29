@@ -2,6 +2,10 @@
 
 # EZCAM: Data, Benchmark, and Policy for Embodied Photography
 
+**Guanzhou Lan**<sup>1,2,\*</sup>, **Xukun Qin**<sup>1,3,\*</sup>, **Pingrui Zhang**<sup>1,4</sup>, **Yuqi Yang**<sup>5</sup>, **Zhigang Wang**<sup>1</sup>, **Bin Zhao**<sup>1,2</sup>
+
+<sup>1</sup>Shanghai Artificial Intelligence Laboratory · <sup>2</sup>Northwest Polytechnical University · <sup>3</sup>Ocean University of China · <sup>4</sup>Fudan University · <sup>5</sup>China Unidata Logistics Information Co., Ltd. · <sup>\*</sup>Equal contribution.
+
 [![Project Page](https://img.shields.io/badge/Project_Page-openfly.art-0a66d6?style=for-the-badge)](https://openfly.art/)
 [![Leaderboard](https://img.shields.io/badge/Leaderboard-EZCAM--Bench-8e44ad?style=for-the-badge)](https://openfly.art/leaderboard/)
 
