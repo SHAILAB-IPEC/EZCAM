@@ -14,7 +14,9 @@
 
 <sup>1</sup>Shanghai Artificial Intelligence Laboratory · <sup>2</sup>Northwest Polytechnical University · <sup>3</sup>Ocean University of China · <sup>4</sup>Fudan University · <sup>5</sup>China Unidata Logistics Information Co., Ltd. · <sup>\*</sup>Equal contribution.
 
+[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b?style=for-the-badge)](paper/EZCAM_arxiv.pdf)
 [![Project Page](https://img.shields.io/badge/Project_Page-openfly.art-0a66d6?style=for-the-badge)](https://openfly.art/)
+[![Hugging Face](https://img.shields.io/badge/Dataset-Hugging_Face-ff9d00?style=for-the-badge)](https://huggingface.co/datasets/IPEC-COMMUNITY/EZCAM)
 [![Leaderboard](https://img.shields.io/badge/Leaderboard-EZCAM--Bench-8e44ad?style=for-the-badge)](https://openfly.art/leaderboard/)
 
 <a href="https://openfly.art/">
@@ -35,11 +37,12 @@ Composition is born in 3D space, not in post-processing. **EZCAM** unites data, 
 
 ## Release Status
 
-- **2026-11** — The [project page](https://openfly.art/) and [EZCAM-Bench leaderboard](https://openfly.art/leaderboard/) are online.
-- **Coming soon** — Paper, training & evaluation code (`code/`), EZCAM-Policy checkpoints (`checkpoints/`), and the Hugging Face dataset release under [`IPEC-COMMUNITY`](https://huggingface.co/IPEC-COMMUNITY).
+- **2026-11** — The [preprint PDF](paper/EZCAM_arxiv.pdf), [project page](https://openfly.art/), [EZCAM-Bench leaderboard](https://openfly.art/leaderboard/), and [Hugging Face dataset](https://huggingface.co/datasets/IPEC-COMMUNITY/EZCAM) are online.
+- **Coming soon** — Training & evaluation code (`code/`) and EZCAM-Policy checkpoints (`checkpoints/`).
 
 ## Repository Layout
 
+- `paper/` — Preprint PDF ([`EZCAM_arxiv.pdf`](paper/EZCAM_arxiv.pdf)).
 - `code/` — Training, inference, and EZCAM-Bench evaluation code (coming soon).
 - `checkpoints/` — Pretrained EZCAM-Policy weights and configuration notes (coming soon).
 
@@ -59,4 +62,4 @@ The [EZCAM-Bench leaderboard](https://openfly.art/leaderboard/) evaluates embodi
 
 ## Citation
 
-The paper and BibTeX entry are coming soon. Until then, please link to the project page: <https://openfly.art/>.
+The preprint is available at [`paper/EZCAM_arxiv.pdf`](paper/EZCAM_arxiv.pdf) (arXiv ID and BibTeX coming soon). Until then, please link to the project page: <https://openfly.art/>.
