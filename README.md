@@ -1,5 +1,13 @@
 <div align="center">
 
+<a href="https://openfly.art/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/openfly-b1-logo-tagline-cobalt.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/openfly-b1-logo-tagline-cobalt-light.svg">
+    <img alt="OpenFly — Aerial Embodied Intelligence" src=".github/assets/openfly-b1-logo-tagline-cobalt-light.svg" height="80">
+  </picture>
+</a>
+
 # EZCAM: Data, Benchmark, and Policy for Embodied Photography
 
 **Guanzhou Lan**<sup>1,2,\*</sup>, **Xukun Qin**<sup>1,3,\*</sup>, **Pingrui Zhang**<sup>1,4</sup>, **Yuqi Yang**<sup>5</sup>, **Zhigang Wang**<sup>1</sup>, **Bin Zhao**<sup>1,2</sup>
